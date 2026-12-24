@@ -1,0 +1,32 @@
+/* Find the Largest Element in an Array
+
+Given a non-empty integer array nums, return its largest element.
+
+Example 1
+Input: nums = [2, 5, 1, 9, 3]
+Output: 9
+
+Explanation: Among all elements, 9 is the greatest value.
+
+Example 2
+Input: nums = [-4, -1, -9, -2]
+Output: -1
+
+Explanation: Among all negative numbers, -1 is the greatest value. */
+
+fun main() {
+    val nums = intArrayOf(-4, -1, -9, -2)
+    val results: Int = findLargestElementinArray(nums)
+    println(results)
+}
+
+fun findLargestElementinArray(nums: IntArray): Int {
+    var largestElement = Int.MIN_VALUE
+    for (i in 0 until nums.size) {
+          if (largestElement < nums[i]) {
+              largestElement = nums[i]
+          }
+    }
+    return largestElement
+}
+
