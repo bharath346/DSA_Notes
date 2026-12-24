@@ -1,0 +1,34 @@
+/* Linear Search Algorithm
+
+Given an integer array nums and an integer target, return the first index at which target occurs.
+
+Return -1 when target is not present in the array. Use zero-based indexing: the first element is at index 0.
+
+Example 1
+Input: nums = [10, 20, 30, 40, 50], target = 30
+Output: 2
+
+Explanation: The target element 30 is present at index 2, so the answer is 2.
+
+Example 2
+Input: nums = [5, 8, 12, 16], target = 10
+Output: -1
+
+Explanation: The target element 10 is not present in the array, so the answer is -1. */
+
+
+fun main() {
+    val nums = intArrayOf(10, 20, 30, 40, 50)
+    val targets = 30
+    val results: Int = findElementIndex(nums, targets)
+    println(results)
+}
+
+fun findElementIndex(nums: IntArray, targets: Int): Int {
+    for (i in 0 until nums.size) {
+        if (nums[i] == targets) {
+            return i
+        }
+    }
+    return -1
+}
